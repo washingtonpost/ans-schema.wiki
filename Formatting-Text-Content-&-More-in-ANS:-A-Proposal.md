@@ -1,3 +1,5 @@
+# Formatting Text Content & More in ANS: A Proposal
+
 _NOTE: The following is merely a proposal and represents the opinion of
 no one other than its author._
 
@@ -21,6 +23,7 @@ The current representation of text in ANS looks like this:
 Text is stored in the `content` attribute of a text content element and set of HTML tags that implicitly includes `<strong>`, `<em>`, `<a>` and others is expected to be used to format text. (Note: this allowable subset of HTML is deliberately undefined and unenforced.)
 
 This is useful for:
+
 * _Importing Content_ - Many legacy CMSes, including ones in use at Washington Post, store content as HTML, and thus having a direct pathway for sections of HTML content into ANS is expedient.
 * _WYSIWYG Editor_ - Virtually all browsers support the "contenteditable" attribute to some degree, so using HTML for some of the formatting allows Ellipsis to take advantage of that fact.
 * _HTML Templates_ - Simple templates can copy the text value as-is with no additional parsing or rendering.
@@ -47,9 +50,9 @@ It should also:
 
   * Blockquotes, Headers -> converted to header or blockquote element with inner text node
   * Text has `content` and/or `content_tree` property
-    - `Content` is formatted HTML (as now), `content_tree` is text + selections
+    - `content` is formatted HTML (as now), `content_tree` is text + selections
     - If both present on input, `content_tree` is canonical, `content` is discarded
-        - Implementation: if only `content` present on input, it will be converted to content_tree at requestt-time in Story API (so content_tree is cached in Content API, but can be regenerated from Story API if necessary)
+        - Implementation: if only `content` present on input, it will be converted to `content_tree` at request-time in Story API (so content_tree is cached in Content API, but can be regenerated from Story API if necessary)
     - Both present in rendering (HTML may be phased out over time)
 
 Example:
@@ -104,7 +107,7 @@ Best Shown By Example:
 }
 ```
 
-#### Attributes are generic modifications than can be applied to content elements OR selections ####
+#### Attributes are modifications that can be applied to content elements OR selections ####
 
 The same approach used to add content_elements to a document is used to add attributes to an element or a selection.
 
@@ -122,7 +125,7 @@ Best Shown By Example:
     {
       "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAB",
       "type": "text",
-      "content": "To this point, ANS has remained an <em>HTML-centric</em> documment format.",
+      "content": "To this point, <a href=\"https://github.com/washingtonpost/ans-schema\">ANS</a> has remained an <strong><em>HTML-centric</em></strong> documment format.",
       "content_tree": {
         "text": "To this point, ANS has remained an HTML-centric document format.",
         "selections": [
@@ -136,24 +139,87 @@ Best Shown By Example:
                 "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAD",
                 "type": "attribute",
                 "attribute_type": "text_style",
-                "styles": [ "italics" ]
+                "styles": [ "italics", "bold" ]
+              }
+            ]
+          },
+          {
+            "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAE",
+            "type": "selection",
+            "start": 15,
+            "end": 18,
+            "attributes": [
+              {
+                "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAF",
+                "type": "attribute",
+                "attribute_type": "link_url",
+                "url": "https://github.com/washingtonpost/ans-schema/blob/master/src/main/resources/schema/ans/0.5.0/story-elements/text.json"
               }
             ]
           }
         ],
-        "attributes": [
-          {
-            "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAE",
-            "type": "attribute",
-            "attribute_type": "link_url",
-            "url": "https://github.com/washingtonpost/ans-schema/blob/master/src/main/resources/schema/ans/0.5.0/story-elements/text.json"
-          }
-        ]
-      }
+      },
+      "attributes": ...
+    }
+  ],
+  "attributes": ...
+}
+```
+
+
+It is important to note that an attribute can be applied to a content element, independent of a selection, as well. Thus one could achieve linking via non-text content:
+
+```
+{
+  "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAG",
+  "type": "image",
+  "url": "https://img.washingtonpost.com/rf/image_908w/2010-2019/WashingtonPost/2012/06/29/Outlook/Advance/Images/511969927-363.jpg",
+  "attributes": [
+    {
+      "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAH",
+      "type": "attribute",
+      "attribute_type": "link_url",
+      "url": "https://github.com/washingtonpost/ans-schema/blob/master/src/main/resources/schema/ans/0.5.0/story-elements/text.json"
     }
   ]
 }
+
 ```
+
+or even apply an attribute to an entire text block (note that an outer attribute like this would *not* be reflected in a text element's `content` attribute)
+
+```
+{
+  "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAI",
+  "type": "text",
+  "content": "I decided to make this <em>entire</em> sentence a link.",
+  "content_tree": {
+    "text": "I decided to make this entire sentence a link.",
+    "selections": [{
+      "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAJ",
+      "type": "selection",
+      "start": 23,
+      "end": 29,
+      "attributes": [{
+        "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAK",
+        "type": "attribute",
+        "attribute_type": "text_style",
+        "styles": [ "italics" ]
+      }]
+    }],
+  },
+  "attributes": [{
+    "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAL",
+    "type": "attribute",
+    "attribute_type": "link_url",
+    "url": "https://github.com/washingtonpost/ans-schema/blob/master/src/main/resources/schema/ans/0.5.0/story-elements/text.json"
+  }]
+}
+
+```
+
+
+
 
 #### With attributes + element ids, it's easy to imagine how "intentful relationships" can be implemented
 
@@ -285,14 +351,10 @@ Document size and readability take a big hit. A lot of ambiguities with the HTML
 I'm sure there are others!
 
 
-##### What is the limit on text formatting we should support? #####
+#### What is the limit on text formatting we should support? ####
 
 This line is blurry -- the medium is the message. Ideally, the formatting should be as generic and 'intentful' as possible. Any text change that will only make sense in conjunction with a specific font, or in a specific rendering environment should probably not be present.
 
-##### What were the immediate catalysts for this proposal? #####
+#### What were the immediate catalysts for this proposal? ####
 
 Specific feature requests from Content API users (image linking, text-wrap alignment) and general feature requests from future Rainbow users.
-
-
-
-
