@@ -134,28 +134,32 @@ Best Shown By Example:
             "type": "selection",
             "start": 35,
             "end": 47,
-            "attributes": [
-              {
-                "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAD",
-                "type": "attribute",
-                "attribute_type": "text_style",
-                "styles": [ "italics", "bold" ]
-              }
-            ]
+            "attributes": {
+              "text_style": [
+                {
+                  "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAD",
+                  "type": "attribute",
+                  "attribute_type": "text_style",
+                  "styles": [ "italics", "bold" ]
+                }
+              ]
+            }
           },
           {
             "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAE",
             "type": "selection",
             "start": 15,
             "end": 18,
-            "attributes": [
-              {
-                "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAF",
-                "type": "attribute",
-                "attribute_type": "link_url",
-                "url": "https://github.com/washingtonpost/ans-schema/blob/master/src/main/resources/schema/ans/0.5.0/story-elements/text.json"
-              }
-            ]
+            "attributes": {
+              "link_url": [
+                {
+                  "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAF",
+                  "type": "attribute",
+                  "attribute_type": "link_url",
+                  "url": "https://github.com/washingtonpost/ans-schema/blob/master/src/main/resources/schema/ans/0.5.0/story-elements/text.json"
+                }
+              ]
+            }
           }
         ],
       },
@@ -174,14 +178,15 @@ It is important to note that an attribute can be applied to a content element, i
   "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAG",
   "type": "image",
   "url": "https://img.washingtonpost.com/rf/image_908w/2010-2019/WashingtonPost/2012/06/29/Outlook/Advance/Images/511969927-363.jpg",
-  "attributes": [
-    {
-      "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAH",
-      "type": "attribute",
-      "attribute_type": "link_url",
-      "url": "https://github.com/washingtonpost/ans-schema/blob/master/src/main/resources/schema/ans/0.5.0/story-elements/text.json"
+  "attributes": {
+     "link_url": [{
+        "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAH",
+        "type": "attribute",
+        "attribute_type": "link_url",
+        "url": "https://github.com/washingtonpost/ans-schema/blob/master/src/main/resources/schema/ans/0.5.0/story-elements/text.json"
+      }]
     }
-  ]
+  }
 }
 
 ```
@@ -200,20 +205,24 @@ or even apply an attribute to an entire text block (note that an outer attribute
       "type": "selection",
       "start": 23,
       "end": 29,
-      "attributes": [{
-        "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAK",
-        "type": "attribute",
-        "attribute_type": "text_style",
-        "styles": [ "italics" ]
-      }]
+      "attributes": {
+        "text_style": [{
+          "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAK",
+          "type": "attribute",
+          "attribute_type": "text_style",
+          "styles": [ "italics" ]
+        }]
+      }
     }],
   },
-  "attributes": [{
-    "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAL",
-    "type": "attribute",
-    "attribute_type": "link_url",
-    "url": "https://github.com/washingtonpost/ans-schema/blob/master/src/main/resources/schema/ans/0.5.0/story-elements/text.json"
-  }]
+  "attributes": {
+    "link_url": [{
+      "_id": "AAAAAAAAAAAAAAAAAAAAAAAAAL",
+      "type": "attribute",
+      "attribute_type": "link_url",
+      "url": "https://github.com/washingtonpost/ans-schema/blob/master/src/main/resources/schema/ans/0.5.0/story-elements/text.json"
+    }]
+  }
 }
 
 ```
@@ -231,24 +240,28 @@ or even apply an attribute to an entire text block (note that an outer attribute
   "type": "text",
   "content_tree": {
     "text": "This is a paragraph of text. It is directly related to an image which should be shown alongside this very paragraph if at all possible.",
-    "attributes": [{
-      "type": "attribute",
-      "attribute_type": "element_relationship",
-      "element_id": "2",
-      "relationship": "show_together"
-    }]
+    "attributes": {
+      "element_relationship": [{
+        "type": "attribute",
+        "attribute_type": "element_relationship",
+        "element_id": "2",
+        "relationship": "show_together"
+      }]
+    }
   }
 },
 {
   "_id": "2",
   "type": "image",
   "url": "https://img.washingtonpost.com/rf/image_908w/2010-2019/WashingtonPost/2012/06/29/Outlook/Advance/Images/511969927-363.jpg",
-  "attributes": [{
-    "type": "attribute",
-     "attribute_type": "element_relationship",
-     "element_id": "1",
-     "relationship": "show_together"
-  }]
+  "attributes": {
+    "element_relationship": [{
+      "type": "attribute",
+       "attribute_type": "element_relationship",
+       "element_id": "1",
+       "relationship": "show_together"
+    }]
+  }
 }
 ]
 ```
@@ -284,10 +297,12 @@ For example, a "dateline" is a leading string text that may need to be visually 
       "type": "selection",
       "start": 0,
       "end": 24,
-      "attributes": [{
-        "type": "attribute",
-        "attribute_type": "dateline"
-      }]
+      "attributes": {
+        "dateline": [{
+          "type": "attribute",
+          "attribute_type": "dateline"
+        }]
+      }
     }]
   }
 }
@@ -305,12 +320,14 @@ For example, a "dateline" is a leading string text that may need to be visually 
       "type": "selection",
       "start": 29,
       "end": 34,
-      "attributes": [{
-        "type": "attribute",
-        "attribute_type": "fraction",
-        "numerator": 23,
-        "denominator": 100
-      }]
+      "attributes": {
+        "fraction": [{
+          "type": "attribute",
+          "attribute_type": "fraction",
+          "numerator": 23,
+          "denominator": 100
+        }]
+      }
     }]
   }
 }
@@ -358,3 +375,7 @@ This line is blurry -- the medium is the message. Ideally, the formatting should
 #### What were the immediate catalysts for this proposal? ####
 
 Specific feature requests from Content API users (image linking, text-wrap alignment) and general feature requests from future Rainbow users.
+
+## Updates to this document ##
+
+* 2016/05/16 - Changed `attributes` to be a map of attribute types to a list of attributes of that type, rather than just a straight list
