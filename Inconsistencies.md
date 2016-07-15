@@ -4,3 +4,9 @@
 
 ### Representing published state: .status vs .additional_properties.published vs .revision.edition
 * This is not at all clear or easy to work with.
+
+### Plural vs singular?
+* "headlines" and "subheadlines" are plural, as is "content_elements" and "taxonomy.sites"
+* "description" is singular, even though there can be multiple ones
+* "comments" is plural, even though it is only one (largely unused) object; similar deal with "corrections"
+
