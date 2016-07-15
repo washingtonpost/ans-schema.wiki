@@ -10,3 +10,4 @@
 * "description" is singular, even though there can be multiple ones
 * "comments" is plural, even though it is only one (largely unused) object; similar deal with "corrections"
 
+### Everything about operations.
