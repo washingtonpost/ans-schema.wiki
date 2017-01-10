@@ -11,3 +11,7 @@
 * "comments" is plural, even though it is only one (largely unused) object; similar deal with "corrections"
 
 ### Everything about operations.
+
+### `_id` vs `id`
+
+In principle `_id` means this object's id, and `id` (in  a `.referent`) means some other object's id.  In practice, this is totally confusing and unclear -- and we don't do the same for `type` although the same argument could be made.  `referent_id` and `referent_type` would be more explicit, perhaps?
