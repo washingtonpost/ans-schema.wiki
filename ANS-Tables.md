@@ -30,14 +30,14 @@ Explicit sizing options are deliberately not included. (This can mostly be contr
 
 Data columns should be explicitly defined in the `columns` attribute. The following attributes can be set:
 
-* `_id` Required and automatically-generated.
+* `_id` Automatically-generated.
 * `text_alignment` can be optionally set and applies to the entire column.  
 * `title` text element can be optionally supplied here which can function as a table header for a column.  **If at least one column has a title than a header row containing the title should be added to the table. Otherwise it should be omitted.**
 * `borders` an array of strings with the possible values `"left"` and `"right"`
 
 ## Explicitly Defined Rows - `rows`
 
-* `_id` Required and automatically-generated.
+* `_id` Automatically-generated.
 * `title` text element can be optionally supplied here which can function as a table header for a row.  **If at least one row has a title then a header column containing the title should be added to the table. Otherwise it should be omitted.**
 * `borders` an array of strings with the possible values `"left"` and `"right"`
 * `cells` an array of cell objects. 
@@ -46,7 +46,7 @@ Data columns should be explicitly defined in the `columns` attribute. The follow
 
 Currently these objects have just two properties:
 
-* `_id`
+* `_id` - Automatically-generated
 * `cell_content` - currently this object can only be an ANS `text` element. 
 
 
@@ -107,6 +107,7 @@ Currently these objects have just two properties:
 
       "rows": [
         {
+          "_id": "AAAAAAAAAAAAAAAAC",
           "title": {
             "type": "text",
             "content": "2000"
@@ -116,12 +117,14 @@ Currently these objects have just two properties:
 
           "cells": [
             {
+              "_id": "AAAAAAAAAAAAAAAACA",
               "cell_content": {
                 "type": "text",
                 "content": "$19.44"
               }
             },
             {
+              "_id": "AAAAAAAAAAAAAAAACB",
               "cell_content": {
                 "type": "text",
                 "content": "$15.22"
@@ -132,6 +135,8 @@ Currently these objects have just two properties:
 
         {
 
+          "_id": "AAAAAAAAAAAAAAAAD",
+
           "title": {
             "type": "text",
             "content": "2007"
@@ -139,12 +144,16 @@ Currently these objects have just two properties:
 
           "cells": [
             {
+              "_id": "AAAAAAAAAAAAAAAADA",
+ 
               "cell_content": {
                 "type": "text",
                 "content": "$19.45"
               }
             },
             {
+              "_id": "AAAAAAAAAAAAAAAADB",
+
               "cell_content": {
                 "type": "text",
                 "content": "$15.90"
