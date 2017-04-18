@@ -5,6 +5,7 @@ Render stats in a series with supplementary text.
 https://www.washingtonpost.com/sports/nationals/ryan-zimmerman-returns-as-nationals-top-marlins-for-90th-win-3-2/2014/09/20/ff3a05b8-40ff-11e4-9587-5dafd96295f0_story.html?utm_term=.bc80951132c7
 
 
+
 # Example
 
 ```
@@ -96,6 +97,52 @@ https://www.washingtonpost.com/sports/nationals/ryan-zimmerman-returns-as-nation
 
 # Example 2
 
+https://www.washingtonpost.com/sports/wizards/2014-nba-playoffs-wizards-lose-19-point-lead-fall-to-paul-george-and-pacers/2014/05/11/c08ec1e8-d979-11e3-bda1-9b46b2066796_story.html?utm_term=.a3ed7ec11c17
+
 ```
+{
+  "_id": "AAAAAAAAAAABCDEFGH",
+  "type": "statistic_boxes",
+
+  "direction": "vertical",
+
+  "citation": {
+    "type": "text",
+    "content": "Source: The Washington Post"
+  },
+
+  "boxes":
+  [
+    {
+      "label": {
+        "type": "text",
+        "content": "First Quarter"
+      },
+
+      "statistic": {
+        "type": "text",
+        "content": "57.9"
+      },
+      "description": {
+        "type": "text",
+        "content": "11 for 19"
+      }
+    },
+    {
+      "label": {
+        "type": "text",
+        "content": "Second Quarter"
+      },
+      "statistic": {
+        "type": "text",
+        "content": "52.2"
+      },
+      "description": {
+        "type": "text",
+        "content": "12 for 23"
+      }
+    }
+  ]   
+}
 
 ```
