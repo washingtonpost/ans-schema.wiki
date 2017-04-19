@@ -101,7 +101,7 @@ https://www.washingtonpost.com/sports/wizards/2014-nba-playoffs-wizards-lose-19-
 ```
 {
   "_id": "AAAAAAAAAAABCDEFGH",
-  "type": "statistic_boxes",
+  "type": "statistic_series",
 
   "direction": "vertical",
 
