@@ -6,7 +6,7 @@ https://www.washingtonpost.com/lifestyle/kidspost/who-deserves-a-shot-at-the-nba
 
 https://www.washingtonpost.com/news/capital-weather-gang/wp/2017/03/02/does-a-record-warm-winter-mean-a-super-hot-summer-in-d-c/
 
-Ellipsis needs to create data charts like these within an article. They need to add borders on rows or columns, a citation, and align data in cells.  Rows and columns can may or may not be titled.  
+Ellipsis needs to create data charts like these within an article. They need to add borders on rows or columns, a citation, and align data in cells.  Rows and columns may or may not be titled.  
 
 The newsroom also uses Methode/HTML tables for other purposes via templates -- notably timelines and bar charts. These are used less often and are each tied to specific template. For Ellipsis and ANS purposes, they should be considered a separate use case. See [ANS Stat Boxes](https://github.com/washingtonpost/ans-schema/wiki/ANS-Stat-Boxes).
 
