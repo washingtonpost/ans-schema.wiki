@@ -30,7 +30,7 @@ An ANS credits object, can denormalize authors from author service. Intended to 
 
 ## No width/height/sizing options
 
-Explicit sizing options are deliberately not included. (This can mostly be controlled with CSS.)
+Explicit sizing options are deliberately not included. 
 
 ## Explicitly Defined Columns - `columns`
 
