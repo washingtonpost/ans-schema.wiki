@@ -45,7 +45,7 @@ Data columns should be explicitly defined in the `columns` attribute. The follow
 
 * `_id` Automatically-generated.
 * `title` text element can be optionally supplied here which can function as a header for a row.  **If at least one row has a title then a header column containing the title should be added to the chart. Otherwise it should be omitted.**
-* `borders` an array of strings with the possible values `"left"` and `"right"`
+* `borders` an array of strings with the possible values `"top"` and `"bottom"`
 * `cells` an array of cell objects. 
 
 ## Cells
