@@ -19,7 +19,7 @@ https://www.washingtonpost.com/sports/nationals/ryan-zimmerman-returns-as-nation
     "content": "Source: The Washington Post"
   },
 
-  "boxes":
+  "items":
   [
     {
       "label": {
@@ -110,7 +110,7 @@ https://www.washingtonpost.com/sports/wizards/2014-nba-playoffs-wizards-lose-19-
     "content": "Source: The Washington Post"
   },
 
-  "boxes":
+  "items":
   [
     {
       "label": {
