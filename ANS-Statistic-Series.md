@@ -1,17 +1,16 @@
 # Problem
 
-Render stats in a series with supplementary text.
-
-https://www.washingtonpost.com/sports/nationals/ryan-zimmerman-returns-as-nationals-top-marlins-for-90th-win-3-2/2014/09/20/ff3a05b8-40ff-11e4-9587-5dafd96295f0_story.html?utm_term=.bc80951132c7
-
-
+Ellipsis needs to render statistics in a series with supplementary text. (This is the replacement for the timeline and rail templates in Methode.)
 
 # Example
+
+
+https://www.washingtonpost.com/sports/nationals/ryan-zimmerman-returns-as-nationals-top-marlins-for-90th-win-3-2/2014/09/20/ff3a05b8-40ff-11e4-9587-5dafd96295f0_story.html?utm_term=.bc80951132c7
 
 ```
 {
   "_id": "AAAAAAAAAAABCDEFGH",
-  "type": "statistic_boxes",
+  "type": "statistic_series",
 
   "direction": "vertical",
 
