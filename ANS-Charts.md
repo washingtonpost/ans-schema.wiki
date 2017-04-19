@@ -14,7 +14,7 @@ The following proposal deals specifically with the use case of creating a basic 
 
 # Proposal
 
-A new (new) tables format that includes row/column settings and a citation, and models cells as text elements (rather than strings.)
+A new `chart` format that includes row/column settings and a citation, and models cells as text elements (rather than strings.)
 
 ## Title
 
@@ -38,13 +38,13 @@ Data columns should be explicitly defined in the `columns` attribute. The follow
 
 * `_id` Automatically-generated.
 * `text_alignment` can be optionally set and applies to the entire column.  
-* `title` text element can be optionally supplied here which can function as a table header for a column.  **If at least one column has a title than a header row containing the title should be added to the table. Otherwise it should be omitted.**
+* `title` text element can be optionally supplied here which can function as a header for a column.  **If at least one column has a title than a header row containing the title should be added to the chart. Otherwise it should be omitted.**
 * `borders` an array of strings with the possible values `"left"` and `"right"`
 
 ## Explicitly Defined Rows - `rows`
 
 * `_id` Automatically-generated.
-* `title` text element can be optionally supplied here which can function as a table header for a row.  **If at least one row has a title then a header column containing the title should be added to the table. Otherwise it should be omitted.**
+* `title` text element can be optionally supplied here which can function as a header for a row.  **If at least one row has a title then a header column containing the title should be added to the chart. Otherwise it should be omitted.**
 * `borders` an array of strings with the possible values `"left"` and `"right"`
 * `cells` an array of cell objects. 
 
@@ -67,7 +67,7 @@ Currently these objects have just two properties:
 
       "title": {
         "type": "text",
-        "content": "My Awesome Table"
+        "content": "My Awesome Chart"
       },
 
       "citation": {
