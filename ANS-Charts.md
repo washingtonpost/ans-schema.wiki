@@ -168,3 +168,34 @@ Currently these objects have just two properties:
 }
 ```
 
+# Concerns
+
+### I have a bunch of legacy data with HTML tables. What should I do?
+
+You have a couple of options.  
+
+* Map the data into a `chart` or other existing ANS element as best as possible. If the table you're looking at follows the same usage pattern as the `chart` element described above, this is the best choice.  If it follows mostly the same usage pattern, but requires a few new features, we can consider adding those features.
+
+* Use another ANS element for special cases, or create a new one.  For WaPo timeline/rail templates, there is the statistic series proposal.  If you have other use cases that don't map closely to any existing covered cases, we can create new element types.
+
+* Render as an image. You could take your previous table data, render it at high resolution, and save it as an image.  The preserves the presentation but loses the ability for editors to change it or renderers to reason about it.
+
+* Render as raw html.  As a second-to-last-case resort, you can simply copy the HTML into a `raw_html` element. This will work for the web but likely means the element will be omitted from apps.
+
+* Drop the element.
+
+### Why doesn't this have more formatting options?
+
+ANS Elements should be as narrowly-defined and semantic as possible. The more formatting options that are presented to the user and saved in ANS, the more constrained renderers are in their ability to present the data in an optimal way for their end-users.
+
+### Okay, but why can't I set a column width?
+
+Fixed column widths of any substance make rendering on mobile devices very difficult.  What if a mobile renderer wants to break a table up into multiple parts, or doesn't have as many pixels as the table asks for? Even percentage-based widths can result in columns that are too small to read or cause characters to bleed out. Writers and editors can't be expected to predict every possible format their content will appear in, so better to have them enter the data they want displayed with as much semantic information as possible and let designers  optimize the presentation.
+
+### I have a table doesn't make sense without a fixed column width.
+
+We can always add percentage-based widths in the future if users demand it.  
+
+### What about bar graphs?
+
+We can add additional element types for graphs as demand grows.
