@@ -1,6 +1,7 @@
 # ANS
 ## Release Notes
-* [0.6.0](https://github.com/washingtonpost/ans-schema/wiki/0.6.0-Release-Notes)
+* [0.5.8](https://github.com/washingtonpost/ans-schema/wiki/0.5.8-Release-Notes)
+* [0.6.1](https://github.com/washingtonpost/ans-schema/wiki/0.6.0-Release-Notes)
 * [0.7.0](https://github.com/washingtonpost/ans-schema/wiki/0.7.0-Release-Notes)
 * [0.7.1](https://github.com/washingtonpost/ans-schema/wiki/0.7.1-Release-Notes)
 ## Misc
