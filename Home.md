@@ -8,7 +8,8 @@
 * [0.8.0](https://github.com/washingtonpost/ans-schema/wiki/0.8.0-Release-Notes)
 * [0.8.1](https://github.com/washingtonpost/ans-schema/wiki/0.8.1-Release-Notes)
 * [0.9.0](https://github.com/washingtonpost/ans-schema/wiki/0.9.0-Release-Notes)
-* [0.10.0](https://github.com/washingtonpost/ans-schema/wiki/0.9.0-Release-Notes)
+* [0.10.0](https://github.com/washingtonpost/ans-schema/wiki/0.10.0-Release-Notes)
+* [0.10.4](https://github.com/washingtonpost/ans-schema/wiki/0.10.4-Release-Notes)
 
 ## Misc
 * [Inconsistencies](https://github.com/washingtonpost/ans-schema/wiki/Inconsistencies)
