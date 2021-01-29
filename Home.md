@@ -14,6 +14,8 @@
 * [0.10.3](https://github.com/washingtonpost/ans-schema/wiki/0.10.3-Release-Notes)
 * [0.10.4](https://github.com/washingtonpost/ans-schema/wiki/0.10.4-Release-Notes)
 * [0.10.6](https://github.com/washingtonpost/ans-schema/wiki/0.10.6-Release-Notes)
+* [0.10.7](https://github.com/washingtonpost/ans-schema/wiki/0.10.7-Release-Notes)
+
 
 ## Misc
 * [Inconsistencies](https://github.com/washingtonpost/ans-schema/wiki/Inconsistencies)
