@@ -16,6 +16,7 @@
 * [0.10.6](https://github.com/washingtonpost/ans-schema/wiki/0.10.6-Release-Notes)
 * [0.10.7](https://github.com/washingtonpost/ans-schema/wiki/0.10.7-Release-Notes)
 * [0.10.8](https://github.com/washingtonpost/ans-schema/wiki/0.10.8-Release-Notes)
+* [0.10.9](https://github.com/washingtonpost/ans-schema/wiki/0.10.9-Release-Notes)
 
 
 ## Misc
